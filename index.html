@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1424">
+  <meta name="description" content="Пять этапов пригона авто из США: от подбора на аукционе до оформления и выдачи.">
+  <title>Пригон авто из США — маршрут доставки</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="js.js" defer></script>
+</head>
+<body>
+  <div class="page" id="start">
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a class="brand" href="#start" aria-label="Авто из США, к началу страницы">
+          <span class="brand__flag" aria-hidden="true"></span>
+          <span>АВТО <strong>ИЗ США</strong></span>
+        </a>
+        <a class="header-link" href="#route">Этапы доставки <span aria-hidden="true">↘</span></a>
+      </div>
+    </header>
+
+    <main class="track" id="track">
+      <div class="road" aria-hidden="true">
+        <div class="road__trail" id="trail"></div>
+      </div>
+      <div class="car" id="car" aria-hidden="true">
+        <img class="car__body" src="images/auto.png" width="360" height="360" alt="">
+      </div>
+
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero__intro">
+          <p class="origin"><span aria-hidden="true"></span> США <b aria-hidden="true">→</b> ВАШ ГОРОД</p>
+          <h1 id="hero-title">Пригон авто<br>из <em>США</em></h1>
+          <p class="hero__description">От ставки на американском аукционе до получения ключей. Проследите весь путь автомобиля.</p>
+          <a class="button" href="#auction">Начать маршрут <span aria-hidden="true">↓</span></a>
+        </div>
+
+        <div class="hero__marker" aria-hidden="true"></div>
+
+        <nav class="route" id="route" aria-labelledby="route-title">
+          <h2 id="route-title">Путь автомобиля</h2>
+          <ol>
+            <li><a href="#auction"><span class="route__number" aria-hidden="true">01</span> Аукцион <span class="route__arrow" aria-hidden="true">↗</span></a></li>
+            <li><a href="#inspection"><span class="route__number" aria-hidden="true">02</span> Проверка и выкуп <span class="route__arrow" aria-hidden="true">↗</span></a></li>
+            <li><a href="#transport"><span class="route__number" aria-hidden="true">03</span> Доставка в порт <span class="route__arrow" aria-hidden="true">↗</span></a></li>
+            <li><a href="#shipping"><span class="route__number" aria-hidden="true">04</span> Морская перевозка <span class="route__arrow" aria-hidden="true">↗</span></a></li>
+            <li><a href="#handover"><span class="route__number" aria-hidden="true">05</span> Оформление и выдача <span class="route__arrow" aria-hidden="true">↗</span></a></li>
+          </ol>
+        </nav>
+      </section>
+
+      <section class="chapter chapter--media-left" id="auction" aria-labelledby="auction-title">
+        <figure class="chapter__media">
+          <img src="images/auction.webp" width="1200" height="800" alt="Ряды автомобилей на площадке американского аукциона">
+        </figure>
+        <div class="chapter__marker" aria-hidden="true"><span>01</span></div>
+        <div class="chapter__text">
+          <span class="chapter__num">Этап 01 / 05</span>
+          <h2 id="auction-title">Подбор на аукционе</h2>
+          <p>Определяем бюджет и подбираем лоты по марке, комплектации и состоянию. Сравниваем варианты с учётом стоимости доставки и оформления.</p>
+        </div>
+      </section>
+
+      <section class="chapter chapter--media-right" id="inspection" aria-labelledby="inspection-title">
+        <figure class="chapter__media">
+          <img src="images/inspection.webp" width="1200" height="800" alt="Специалист с диагностическим планшетом осматривает автомобиль" loading="lazy">
+        </figure>
+        <div class="chapter__marker" aria-hidden="true"><span>02</span></div>
+        <div class="chapter__text">
+          <span class="chapter__num">Этап 02 / 05</span>
+          <h2 id="inspection-title">Проверка и выкуп</h2>
+          <p>Изучаем историю по VIN, фотографии повреждений и документы лота. Согласовываем предельную ставку и после победы оплачиваем автомобиль.</p>
+        </div>
+      </section>
+
+      <section class="chapter chapter--media-left" id="transport" aria-labelledby="transport-title">
+        <figure class="chapter__media">
+          <img src="images/transport.webp" width="1200" height="800" alt="Автовоз с машинами на американской трассе" loading="lazy">
+        </figure>
+        <div class="chapter__marker" aria-hidden="true"><span>03</span></div>
+        <div class="chapter__text">
+          <span class="chapter__num">Этап 03 / 05</span>
+          <h2 id="transport-title">Доставка в порт</h2>
+          <p>Автовоз забирает машину с аукционной площадки и везёт на терминал. В порту фотографируют состояние авто перед отправкой и готовят груз к погрузке.</p>
+        </div>
+      </section>
+
+      <section class="chapter chapter--media-right" id="shipping" aria-labelledby="shipping-title">
+        <figure class="chapter__media">
+          <img src="images/shipping.webp" width="1200" height="800" alt="Контейнеровоз у причала с портовыми кранами" loading="lazy">
+        </figure>
+        <div class="chapter__marker" aria-hidden="true"><span>04</span></div>
+        <div class="chapter__text">
+          <span class="chapter__num">Этап 04 / 05</span>
+          <h2 id="shipping-title">Морская перевозка</h2>
+          <p>Машину закрепляют в контейнере и отправляют в порт назначения. По номеру контейнера можно следить за статусом перевозки.</p>
+        </div>
+      </section>
+
+      <section class="chapter chapter--media-left" id="handover" aria-labelledby="handover-title">
+        <figure class="chapter__media">
+          <img src="images/handover.webp" width="1200" height="800" alt="Передача ключей владельцу на площадке выдачи автомобиля" loading="lazy">
+        </figure>
+        <div class="chapter__marker" aria-hidden="true"><span>05</span></div>
+        <div class="chapter__text">
+          <span class="chapter__num">Этап 05 / 05</span>
+          <h2 id="handover-title">Оформление и выдача</h2>
+          <p>После прибытия автомобиль проходит таможенное оформление. Затем его можно забрать на площадке выдачи или организовать доставку в ваш город.</p>
+        </div>
+      </section>
+
+      <footer class="finish" id="finish">
+        <p>Автомобиль прибыл</p>
+        <a class="header-link" href="#start">В начало маршрута <span aria-hidden="true">↑</span></a>
+      </footer>
+    </main>
+  </div>
+</body>
+</html>
